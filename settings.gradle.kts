@@ -1,3 +1,5 @@
+rootProject.name = "tms-varseltekst-monitor"
+
 pluginManagement {
     repositories {
         gradlePluginPortal()
@@ -5,8 +7,6 @@ pluginManagement {
         maven(url = uri("https://github-package-registry-mirror.gc.nav.no/cached/maven-release"))
     }
 }
-
-rootProject.name = "tms-varseltekst-monitor"
 
 include("api")
 dependencyResolutionManagement {
