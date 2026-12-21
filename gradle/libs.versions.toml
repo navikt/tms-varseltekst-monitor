@@ -1,6 +1,6 @@
 [versions]
 
-apachePoi = "6.0.0"
+apachePoi = "6.0.1"
 
 [libraries]
 
